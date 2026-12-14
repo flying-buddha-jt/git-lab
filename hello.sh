@@ -1,1 +1,2 @@
 echo "Привет, Git"
+date
