@@ -1,2 +1,1 @@
 echo "Привет, Git"
-date
